@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>Happy Birthday — Bilkisu 💗</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<!-- Floating hearts -->
+<div class="hearts" id="hearts"></div>
+
+<header>
+<div class="title">
+<div class="logo">B</div>
+<div>
+<h1>Happy Birthday, <span class="name-badge">
+Bilkisu 💗
+</span></h1>
+<small>Today is all about you — your smile lights up the room 💗</small>
+</div>
+</div>
+
+<div>
+<button id="musicToggle" aria-label="Play Music">
+▶ Play Music
+<audio id="bgMusic"  src="audio/51_Maroon_5-Girls_.mp3" autoplay loop></audio>
+</button>
+</div>
+</header>
+
+<main class="container">
+
+<!-- Hero -->
+<section class="hero card">
+<div class="hero-left">
+<h2>Dear
+Bilkisu 💗
+, this day is all about you 🌹</h2>
+<p>
+I made this little space just for you… and honestly, I wish I could do even more. You deserve things far bigger and more beautiful than anything I could ever create on a screen. This is my way of saying: you mean a lot to me, more than you may even realise.🌹
+</p>
+
+<div class="nav">
+<button onclick="openSection('letter')">Home </button>
+<button onclick="openSection('gallery')">📸 Gallery</button>
+<button onclick="openSection('gift')">📜 Special Note</button>
+</div>
+</div>
+
+<div class="hero-right">
+
+<div class="daily-card">
+<strong>Thought of the Day</strong>
+<small> Every moment with you adds a softer glow to life.</small>
+</div>
+
+<div class="controls">
+<button onclick="openSection('letter')" class="start-btn">Start</button>
+<button onclick="toggleFloating()">Toggle Hearts</button>
+</div>
+
+</div>
+</section>
+
+<!-- Letter -->
+<section id="letter" class="section card">
+<h3> 💗
+ 💌</h3>
+<div class="letter-box">
+<div class="type" id="typedArea"></div>
+</div>
+
+<div class="letter-controls">
+<button onclick="revealFull()">Reveal All</button>
+<button onclick="rewindType()">Restart</button>
+</div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="section card">
+<h3>Memories — Photos & Videos 🎞️</h3>
+<p class="subtext">Click any item to view it larger</p>
+
+<div class="gallery" id="galleryGrid">
+<img src="IMG B/B1.JPG" id="mainImage" />
+<img src="IMG B/B2.JPG" id="mainImage" />
+<img src="IMG B/B15.JPG" id="mainImage"/>
+<img src="IMG B/B16.JPG" id="mainImage"/>
+
+<div class="videos" onclick="openViewer('videos/clip1.mp4')"></div>
+<video controls>
+<source src="IMG B/B3.MOV" type="video/mp4">
+</video>
+<video controls>
+<source src="IMG B/B4.MOV" type="video/mp4">
+</video>
+<video controls>
+<source src="IMG B/B5.MOV" type="video/mp4">
+</video>
+<video controls>
+<source src="IMG B/B6.MOV" type="video/mp4">
+</video>
+<video controls>
+<source src="IMG B/B7.MOV" type="video/mp4">
+</video>
+<video controls>
+<source src="IMG B/B8.MOV" type="video/mp4">
+</video>
+<video controls>
+<source src="IMG B/B10.MP4" type="video/mp4">
+</video>
+<video controls>
+<source src="IMG B/B11.MP4" type="video/mp4">
+</video>
+<video controls>
+<source src="IMG B/B12.MOV" type="video/mp4">
+</video>
+<video controls>
+<source src="IMG B/B13.MP4" type="video/mp4">
+</video>
+<video controls>
+<source src="IMG B/B14.MP4" type="video/mp4">
+</video>
+</div>
+</section>
+
+<!-- Gift -->
+<section id="gift" class="section card">
+<h3>Your Special Note 🌹
+    
+</h3>
+<p class="gift-subtitle">scroll to Read more</p>
+
+<div class="rose-gift-wrapper">
+<!-- Love Letter Scroll -->
+<div id="letterContainer" class="hidden">
+<div class="letter-scroll">
+<p class="letter-text">
+My dearest,<br><br>
+Happy Birthday, beautiful.
+
+Today I’m not just celebrating your new age — I’m celebrating the rare, gentle, amazing soul you are.
+
+
+
+We’ve known each other since 2021, yet somehow you still feel like one of the most unforgettable parts of my life. There’s something about you… the way you carry yourself, the softness in your voice, the calm strength in your heart — it stays with me long after we talk.
+
+
+
+You are special, Bilkisu.
+
+In a quiet, powerful way that’s impossible to ignore.
+
+In a way that makes my heart slow down and speed up at the same time.
+
+
+
+I care about you more than I ever planned to admit. You’ve become someone I think about with warmth, someone whose happiness genuinely matters to me. And on your birthday, I just want you to feel deeply loved, appreciated, and seen — because you truly deserve that and more.
+
+
+
+I pray this year brings you the peace you protect, the joy you give, and a love that feels safe and real.
+
+And if life ever gives me the chance… I would love to be someone who adds to that joy.
+
+
+
+Enjoy your day, my dear.
+
+You deserve the best of everything.
+
+
+
+With all my affection,<br><br>
+Ahmad  ❤️<br><br>
+</p>
+</div>
+</div>
+
+<!-- The rose scene -->
+<div class="rose-scene">
+<div class="rose-stem"></div>
+<div class="rose-leaf leaf-left"></div>
+<div class="rose-leaf leaf-right"></div>
+<div class="rose-bud">
+<div class="petal petal-1"></div>
+<div class="petal petal-2"></div>
+<div class="petal petal-3"></div>
+</div>
+</div>
+</div>
+
+<p id="roseMessage" class="rose-message">
+Just like this rose,
+Happy Birthday, Bilkisu. 🌹
+</p>
+</section>
+
+<!-- Put these near the bottom of index.html, before </body> -->
+<audio id="roseSound">
+<source src="https://www.soundjay.com/buttons/sounds/button-16.mp3" type="audio/mpeg">
+</audio>
+
+<div id="roseSparkles" class="rose-sparkles-layer"></div>
+
+
+<video id="giftVideo" controls style="display:none; margin-top:10px;">
+<source src="videos/short-message.mp4">
+</video>
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- lightbox -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+<img id="lightboxImg">
+<video id="lightboxVid" controls></video>
+</div>
+
+<!-- audio -->
+<audio id="bgMusic" loop>
+<source src="audio/bg-music.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="audio/my-song.mp3">
+<source src="audio/51_Maroon_5-Girls_.mp3">
+</audio>
+
+<script src="app.js"></script>
+
+<div id="zoom" class="modal">
+<img id="" class="z">
+</div>
+
+<!-- Fullscreen Image/Video Viewer -->
+<div id="viewerOverlay" class="viewer-overlay" onclick="closeViewer()">
+<span class="close-btn">&times;</span>
+<img id="viewerImage" class="viewer-content">
+<video id="viewerVideo" class="viewer-content" controls></video>
+</div>
+
+</script>
+</body>
+</html>
